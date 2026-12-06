@@ -4,19 +4,21 @@
 
 [作品一览](#作品一览) · [本地运行](#本地运行) · [交流](#交流) · [许可证](#许可证)
 
-[![《炉火余明》实机画面，金色吸积盘下的木屋亮着灯](./aurum-r7-farmhouse/preview.jpg)](./aurum-r7-farmhouse/)
+[![三件作品的实机拼图，从左到右为《夕凪の街角》、Hearthlight 和《黑洞与紫罗兰》](./assets/portfolio-cover.jpg)](#作品一览)
 
 ## 作品一览
 
 | 作品 | 介绍 | 源码 | 提示词与说明 |
 | --- | --- | --- | --- |
-| [Hearthlight · 炉火余明](#炉火余明) | 驾驶旧皮卡穿过麦田，在黑洞余光里回望仍亮着灯的农舍 | [单文件 HTML](./aurum-r7-farmhouse/Aurum_R7_Cinematic_Farmhouse.html) | [作品说明](./aurum-r7-farmhouse/README.md) |
+| [Hearthlight](#hearthlight) | 驾驶旧皮卡穿过麦田，望向天际的黑洞与金色吸积盘 | [单文件 HTML](./aurum-r7-farmhouse/Aurum_R7_Cinematic_Farmhouse.html) | [作品说明](./aurum-r7-farmhouse/README.md) |
 | [黑洞与紫罗兰](#黑洞与紫罗兰) | 宇航员驻足在风中的紫罗兰花海，望向地平线上流动的吸积盘 | [完整源码](./black-hole-and-violets/) | [作品说明](./black-hole-and-violets/README.md) |
 | [夕凪の街角](#夕凪の街角) | 可以绕看、缩放并切换晴暮与雨天的日式微缩街景 | [单文件 HTML](./yunagi-street/yunagi-street-tram-shadows.html) | [作品说明](./yunagi-street/README.md) · [场景创作提示词](./yunagi-street/yunagi-street-prompt.md) |
 
-### 炉火余明
+### Hearthlight
 
-黑洞的余光落在麦田上，农舍的窗灯和门廊还亮着。沿公路驾驶、停下来环视，或拉长焦距看看窗框和烟囱里的炊烟。画面把实时渲染的车辆和农舍与内嵌的天空、田野影像合在一起。 [操作与影像参考](./aurum-r7-farmhouse/README.md)
+旧皮卡沿着麦田间的公路行驶，黑洞的金色吸积盘横过天际，路边的农舍还亮着灯。你可以停下环视、调节焦距，也可以开启巡航继续向前。 [操作说明](./aurum-r7-farmhouse/README.md)
+
+[![Hearthlight 实机画面，旧皮卡驶过金色麦田，黑洞与发光的吸积盘悬在天际](./aurum-r7-farmhouse/preview.jpg)](./aurum-r7-farmhouse/README.md)
 
 ### 黑洞与紫罗兰
 
@@ -32,7 +34,7 @@
 
 ## 本地运行
 
-- **《炉火余明》** 下载完整 HTML 后双击打开。场景所需文件随 HTML 一起打包，可以离线体验。 [操作说明](./aurum-r7-farmhouse/README.md#运行)
+- **Hearthlight** 下载完整 HTML 后双击打开。场景所需文件随 HTML 一起打包，可以离线体验。 [操作说明](./aurum-r7-farmhouse/README.md#运行)
 - **《夕凪の街角》** 下载 HTML 后双击打开，保持联网以加载 CDN 上的 Three.js。 [运行说明](./yunagi-street/README.md#运行)
 - **《黑洞与紫罗兰》** 下载或克隆仓库后，在项目目录用 Node.js 18 或更新版本运行 `node serve.mjs`。 [完整运行说明](./black-hole-and-violets/README.md#运行)
 
@@ -42,4 +44,4 @@
 
 ## 许可证
 
-本仓库的作品代码采用 MIT 许可证。随作品提供的第三方库和素材按各自的条款使用，来源见项目说明。 [MIT 许可证](./LICENSE) · [《炉火余明》影像参考](./aurum-r7-farmhouse/README.md#影像参考与许可) · [《黑洞与紫罗兰》资源说明](./black-hole-and-violets/README.md#加压服资源)
+本仓库的作品代码采用 MIT 许可证。随作品提供的第三方库和素材按各自的条款使用。 [MIT 许可证](./LICENSE) · [《黑洞与紫罗兰》资源说明](./black-hole-and-violets/README.md#加压服资源)
