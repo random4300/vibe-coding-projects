@@ -1,52 +1,40 @@
 # Vibe 大赏 · 创意编程作品集
 
-抖音《Vibe 大赏》系列开源合集，持续收录Three.js 与原生 WebGL 场景、光影实验和网页交互作品。每个作品附有完整可运行的源码，提示词与调优思路均为个人原创。
+抖音《Vibe 大赏》系列开源合集，持续收录 Three.js 与原生 WebGL 场景、光影实验和网页交互作品。每个项目都有可运行的源码和体验说明，已公开的创作提示词随对应作品提供。
 
-[作品一览](#作品一览) · [本地运行](#本地运行) · [许可证](#许可证)
+[作品一览](#作品一览) · [本地运行](#本地运行) · [交流](#交流) · [许可证](#许可证)
 
-[![《夕凪の街角》晴暮实机画面，红白电车驶过高架，桥下的拉面摊亮着暖灯](./yunagi-street/preview.jpg)](#夕凪の街角)
+[![《炉火余明》实机画面，金色吸积盘下的木屋亮着灯](./aurum-r7-farmhouse/preview.jpg)](./aurum-r7-farmhouse/)
 
 ## 作品一览
 
 | 作品 | 介绍 | 源码 | 提示词与说明 |
 | --- | --- | --- | --- |
-| [夕凪の街角](#夕凪の街角) | 可以绕看、缩放并切换晴暮与雨天的日式微缩街景 | [单文件 HTML](./yunagi-street/yunagi-street-tram-shadows.html) | [场景创作提示词](./yunagi-street/yunagi-street-prompt.md) |
-| [黑洞与紫罗兰](#黑洞与紫罗兰) | 宇航员驻足在风中的紫罗兰花海，望向地平线上流动的吸积盘 | [HTML 入口](./black-hole-and-violets/index.html) · [完整源码](./black-hole-and-violets/) | [作品说明](./black-hole-and-violets/README.md) |
+| [Hearthlight · 炉火余明](#炉火余明) | 驾驶旧皮卡穿过麦田，在黑洞余光里回望仍亮着灯的农舍 | [单文件 HTML](./aurum-r7-farmhouse/Aurum_R7_Cinematic_Farmhouse.html) | [作品说明](./aurum-r7-farmhouse/README.md) |
+| [黑洞与紫罗兰](#黑洞与紫罗兰) | 宇航员驻足在风中的紫罗兰花海，望向地平线上流动的吸积盘 | [完整源码](./black-hole-and-violets/) | [作品说明](./black-hole-and-violets/README.md) |
+| [夕凪の街角](#夕凪の街角) | 可以绕看、缩放并切换晴暮与雨天的日式微缩街景 | [单文件 HTML](./yunagi-street/yunagi-street-tram-shadows.html) | [作品说明](./yunagi-street/README.md) · [场景创作提示词](./yunagi-street/yunagi-street-prompt.md) |
 
-### 夕凪の街角
+### 炉火余明
 
-红白双节电车沿钢桁架高架驶过。桥下的拉面摊亮着暖灯，马路对面的贩卖机把桥墩染成淡青色。镜头绕到街面一侧，可以透过玻璃看见书架、咖啡店的座位和便利店的货架。
-
-- 晴暮时，斜阳擦过屋檐和车顶，地块边缘与轨道渐渐没入雾中。
-- 切到雨天，细雨打在沥青上，店招和窗灯映在湿路里，电车前灯沿着枕木向前扫过。
-- 建筑、车辆、招牌和场景纹理由代码生成，场景和交互收在同一个 HTML 文件里。
+黑洞的余光落在麦田上，农舍的窗灯和门廊还亮着。沿公路驾驶、停下来环视，或拉长焦距看看窗框和烟囱里的炊烟。画面把实时渲染的车辆和农舍与内嵌的天空、田野影像合在一起。 [操作与影像参考](./aurum-r7-farmhouse/README.md)
 
 ### 黑洞与紫罗兰
 
 暖金色的吸积盘横过地平线，紫罗兰在风中起伏。一位宇航员立在花海里，静静望着光环。
 
-![《黑洞与紫罗兰》实机画面，金色吸积盘下的宇航员站在紫罗兰花海中](./black-hole-and-violets/preview.jpg)
+[![《黑洞与紫罗兰》实机画面，宇航员站在金色吸积盘下的花海中](./black-hole-and-violets/preview.jpg)](./black-hole-and-violets/README.md)
+
+### 夕凪の街角
+
+红白双节电车沿高架驶过。桥下拉面摊的橙光与贩卖机的青光落在同一条街上。切到雨天，湿路映出店招和窗灯，轨道沿着地块边缘渐渐没入雾中。
+
+[![《夕凪の街角》晴暮实机画面，高架电车从亮灯的拉面摊旁驶过](./yunagi-street/preview.jpg)](./yunagi-street/README.md)
 
 ## 本地运行
 
-### 运行《夕凪の街角》
-
-1. 点作品表里的 **单文件 HTML**，再点 GitHub 文件页右上方的下载按钮 **Download raw file**。
-2. 保持联网，双击下载的 `yunagi-street-tram-shadows.html`。页面会通过 CDN 加载 Three.js。
-3. 拖动旋转，滚轮缩放，右键拖动平移。用页面上的按钮切换天气、暂停动画或重置视角。
-
-想复现场景时，可以复制作品表里的完整提示词，交给编程 AI 生成自己的版本。提示词交代了街区摆位、列车、晴雨光影和雾的过渡。
-
-### 运行《黑洞与紫罗兰》
-
-下载或克隆仓库后，用 Node.js 18 或更新版本启动场景。滚轮、双指捏合和 `+`、`-` 可以调整焦距。
-
-```sh
-cd black-hole-and-violets
-node serve.mjs
-```
-
-用支持 WebGL 2 的浏览器打开场景。[本地预览](http://127.0.0.1:4173/) · [完整运行说明](./black-hole-and-violets/README.md)
+- **《炉火余明》** 下载完整 HTML 后双击打开。场景所需文件随 HTML 一起打包，可以离线体验。 [操作说明](./aurum-r7-farmhouse/README.md#运行)
+- **《夕凪の街角》** 下载 HTML 后双击打开，保持联网以加载 CDN 上的 Three.js。 [运行说明](./yunagi-street/README.md#运行)
+- **《黑洞与紫罗兰》** 下载或克隆仓库后，在项目目录用 Node.js 18 或更新版本运行 `node serve.mjs`。 [完整运行说明](./black-hole-and-violets/README.md#运行)
 
 ## 交流
 
@@ -54,4 +42,4 @@ node serve.mjs
 
 ## 许可证
 
-本仓库的作品代码采用 MIT 许可证。第三方资源的来源与使用条款见各作品说明。[MIT 许可证](./LICENSE) · [《黑洞与紫罗兰》资源说明](./black-hole-and-violets/README.md#加压服资源)
+本仓库的作品代码采用 MIT 许可证。随作品提供的第三方库和素材按各自的条款使用，来源见项目说明。 [MIT 许可证](./LICENSE) · [《炉火余明》影像参考](./aurum-r7-farmhouse/README.md#影像参考与许可) · [《黑洞与紫罗兰》资源说明](./black-hole-and-violets/README.md#加压服资源)
